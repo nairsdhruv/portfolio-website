@@ -99,7 +99,6 @@ CSS custom properties (`:root`) are used to centralize the colour palette. This 
 ## Known Limitations
 
 Although the website meets the assignment requirements, a few limitations remain:
-
 - The contact form uses the `mailto:` protocol and therefore depends on the user's default email client instead of server-side processing.
 - Images are stored locally, so the folder structure must be preserved when deploying the website.
 - The website currently contains only basic CSS transitions and does not include JavaScript-based animations or dynamic interactions.
@@ -129,6 +128,20 @@ Although the website meets the assignment requirements, a few limitations remain
 ### Colour Palette Inspiration
 
 - https://share.google/h8pUfQHdZJOxlUX2e
+
+---
+
+---
+
+## AI Assistance Disclosure
+
+This project was developed by me. However, **ChatGPT (OpenAI)** was used as an assistance tool for the following purposes:
+
+- Writing and improving the majority of this README documentation.
+- Reviewing, debugging, and identifying errors in the HTML and CSS code during development.
+- Providing explanations of web development concepts and suggestions for code improvements.
+
+All implementation decisions, design choices, code integration, testing, and final verification were completed by me.
 
 ---
 
